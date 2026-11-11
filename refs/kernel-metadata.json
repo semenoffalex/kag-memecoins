@@ -1,0 +1,21 @@
+{
+  "id": "parrotexplorator/pump-or-dump-solution-by-petro-s-v1",
+  "id_no": 143477743,
+  "title": "Pump or Dump \u2014 solution by Petro S v1",
+  "code_file": "pump-or-dump-1-minimal-submission.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "memecoins-pump-or-dump"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

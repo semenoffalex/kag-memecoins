@@ -1,0 +1,10 @@
+# Competition tapes and the download archive
+*.parquet
+*.zip
+*.kaggle-partial
+schema/
+
+# Credentials
+access_token
+kaggle.json
+.kaggle/
