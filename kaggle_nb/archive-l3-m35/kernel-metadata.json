@@ -1,0 +1,14 @@
+{
+  "id": "semenoffalex/memecoins-archive-l3-m35",
+  "title": "Memecoins archive L3 margin 0.35",
+  "code_file": "kaggle_archive_l3_m35.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": ["memecoins-pump-or-dump"],
+  "kernel_sources": []
+}

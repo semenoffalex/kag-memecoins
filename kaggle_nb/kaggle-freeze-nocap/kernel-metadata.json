@@ -1,0 +1,14 @@
+{
+  "id": "semenoffalex/memecoins-lgbm-huber-freeze-nocap",
+  "title": "Memecoins LGBM Huber Freeze no cap",
+  "code_file": "kaggle_freeze.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": ["memecoins-pump-or-dump"],
+  "kernel_sources": []
+}
