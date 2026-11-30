@@ -10,7 +10,7 @@ import lightgbm as lgb
 
 from sklearn.isotonic import IsotonicRegression
 
-SOURCE_COMMIT = "PENDING"
+SOURCE_COMMIT = "efe060c04495c5c7049e9b52478134fa7ed37300"
 
 BASE_COLS = ["curve_n","curve_wallets","curve_buy_sol","curve_sell_sol","curve_last60",
     "amm_n","amm_wallets","amm_sol","amm_buy","amm_net","amm_ret",
