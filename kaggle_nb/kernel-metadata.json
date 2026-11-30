@@ -1,6 +1,6 @@
 {
-  "id": "semenoffalex/memecoins-lgbm-huber-freeze",
-  "title": "Memecoins LGBM Huber Freeze",
+  "id": "semenoffalex/memecoins-causal-freeze",
+  "title": "Memecoins Causal Freeze",
   "code_file": "kaggle_freeze.py",
   "language": "python",
   "kernel_type": "script",
@@ -9,6 +9,8 @@
   "enable_tpu": false,
   "enable_internet": false,
   "dataset_sources": [],
-  "competition_sources": ["memecoins-pump-or-dump"],
+  "competition_sources": [
+    "memecoins-pump-or-dump"
+  ],
   "kernel_sources": []
 }
