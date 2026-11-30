@@ -765,7 +765,7 @@ def main():
     ap.add_argument("--preset", default="ens_L5_h14d_m20")
     ap.add_argument("--out", default="submission.csv")
     ap.add_argument("--cache", default="")
-    args = ap.parse_args()
+    args, _ = ap.parse_known_args()
     t0 = time.time()
     cfg = PRESETS[args.preset]
     levels = cfg["levels"]; miss_mode = cfg["miss_mode"]; margin = cfg["margin"]; half_life = cfg["half_life"]
