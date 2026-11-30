@@ -1,6 +1,6 @@
 {
-  "id": "semenoffalex/memecoins-causal-freeze",
-  "title": "Memecoins Causal Freeze",
+  "id": "semenoffalex/memecoins-causal-freeze-fix",
+  "title": "Memecoins Causal Freeze Fix",
   "code_file": "kaggle_freeze.py",
   "language": "python",
   "kernel_type": "script",
