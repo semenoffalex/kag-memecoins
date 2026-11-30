@@ -1,5 +1,3 @@
-"""pipeline/kaggle_freeze.py — self-contained Kaggle submission script."""
-
 import argparse, time
 
 from pathlib import Path
